@@ -12,7 +12,7 @@ Careful attention was paid to adhere to SOLID principles when deciding and utili
 
 Implementation details are listed in the README file under the code section.
 
-Testing was done to ensure the players were initialized correctly and accurately without any incorrect data, players' score cannot be negative, the questions were initialized with the correct, respective information and the event log was tracking progress properly.
+Testing 
 
 
 AI was utilized to understand how to load data from the different file types : csv, xml and json. On typing code into VSCode, the predictive text feature (IntelliSense) automatically generated code snippets, some of which were kept, altered or not used altogether. 
