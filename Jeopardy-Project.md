@@ -10,9 +10,14 @@ The Strategy Pattern (Behavioral Pattern) was used since one object's behavior n
 
 Careful attention was paid to adhere to SOLID principles when deciding and utilizing the design patterns.
 
-Implementation details are listed in the README file under the code section.
+Implementation 
+- To play the game, first begin by clicking the "RUN" button on the top right hand side of the API (looks like a play button)
+- Next, enter the path of the question file as prompted in the terminal
+- Next, enter the number of players and their names 
+- Follow through the questions by answering as prompted
+- Type "QUIT" at any time to exit the game before it ends.
 
-Testing 
+Testing was done on some key aspects of the program, namely on the GameEvent which encompasses how the game functions with the players and questions alike. Another key feature which was tested was the csv import. The tests were conducted to ensure data validity and a smooth flow of the game.
 
 
 AI was utilized to understand how to load data from the different file types : csv, xml and json. On typing code into VSCode, the predictive text feature (IntelliSense) automatically generated code snippets, some of which were kept, altered or not used altogether. 
