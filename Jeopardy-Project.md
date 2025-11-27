@@ -1,3 +1,10 @@
+**Jeopardy Game**
+
+Members: 
+Isaiah Rambhajan - 816032612
+Satyam Mahadeo - 812000199
+
+
 This simulates the Jeopardy Game in Java
 
 **Design Patterns Used:**
@@ -10,7 +17,7 @@ The Strategy Pattern (Behavioral Pattern) was used since one object's behavior n
 
 Careful attention was paid to adhere to SOLID principles when deciding and utilizing the design patterns.
 
-Implementation 
+**Implementation **
 - To play the game, first begin by clicking the "RUN" button on the top right hand side of the API (looks like a play button)
 - Next, enter the path of the question file as prompted in the terminal
 - Next, enter the number of players and their names 
@@ -23,7 +30,7 @@ Testing was done on some key aspects of the program, namely on the GameEvent whi
 AI was utilized to understand how to load data from the different file types : csv, xml and json. On typing code into VSCode, the predictive text feature (IntelliSense) automatically generated code snippets, some of which were kept, altered or not used altogether. 
 
 
-Model Diagram: 
+**Model Diagram: **
 [Jeopardy_Project.drawio-1.pdf](https://github.com/user-attachments/files/23784065/Jeopardy_Project.drawio-1.pdf)
 
 Demo Video: Please see attached file in submission
