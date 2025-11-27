@@ -10,3 +10,7 @@ The Strategy Pattern (Behavioral Pattern) was used since one object's behavior n
 
 
 Careful attention was paid to adhere to SOLID principles when deciding and utilizing the design patterns.
+
+
+Model Diagram: 
+[Jeopardy_Project.drawio-1.pdf](https://github.com/user-attachments/files/23799994/Jeopardy_Project.drawio-1.pdf)
