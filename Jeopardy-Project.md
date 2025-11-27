@@ -26,3 +26,5 @@ AI was utilized to understand how to load data from the different file types : c
 Model Diagram: 
 [Jeopardy_Project.drawio-1.pdf](https://github.com/user-attachments/files/23784065/Jeopardy_Project.drawio-1.pdf)
 
+Demo Video: Please see attached file in submission
+
