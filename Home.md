@@ -6,6 +6,6 @@ This WIKI contains the following pages:
 
 3. Implementation: How to run 
 
-4. Testing: Test cases and suites
+4. Testing and Demo Video: Test cases and suites
 
 5. AI usage
