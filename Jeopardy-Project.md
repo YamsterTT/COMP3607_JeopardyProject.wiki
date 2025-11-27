@@ -19,6 +19,7 @@ The Strategy Pattern (Behavioral Pattern) was used since one object's behavior n
 Careful attention was paid to adhere to SOLID principles when deciding and utilizing the design patterns.
 
 **Implementation **
+- Navigate to "Main.java"
 - To play the game, first begin by clicking the "RUN" button on the top right hand side of the API (looks like a play button)
 - Next, enter the path of the question file as prompted in the terminal
 - Next, enter the number of players and their names 
